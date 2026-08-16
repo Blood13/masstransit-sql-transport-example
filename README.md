@@ -1,3 +1,5 @@
+
+
 # MassTransit SQL transport example
 
 This repository contains usage examples of the MassTransit SQL transport for parallel processing of partitioned message sequences. The five instances of the Consumer application process incoming messages according to specified receive mode, while the Sender application generates them. The resulting traces can be viewed in Jaeger.
@@ -36,7 +38,7 @@ This example demonstrates how messages are processed in parallel, without any pa
 
 1. Open `Example.Consumer/Program.cs` and set the receive mode to `SqlReceiveMode.Normal` (line 36). Restart the consumer and sender applications.
 2. In Jaeger, select `Sender` in the "Service" dropdown. You will see the "Sender: SendMessages" trace. Click on it for full details. Type `partitionkey=2` in the search field in the navbar and press the locate button.
-4. Observe the cyan bars: they overlap, indicating that messages are processed in parallel without any specific order.
+3. Observe the cyan bars: they overlap, indicating that messages are processed in parallel without any specific order.
  
 ![Normal Mode Screenshot](screenshots/normal.png)
 
